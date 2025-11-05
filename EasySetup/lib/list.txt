@@ -1,0 +1,23 @@
+Welcome to 'LazyUser'
+
+*This script created to make things easier to:  
+	-update 
+	-upgrade 
+	-install with (apt,dnf) or flatpak and more common stuff 
+
+Script_Version= 0.3 Alpha
+Made by:Moh2ad.THR
+-------------------------------------------------------------------------
+1. update system
+2. upgrade system
+3. install package
+4. remove package
+5. Clean
+6. show all system info 
+7. Show Time & date
+8.Show Calendar
+9.search for file
+10.Search for word
+________________________
+*choose one of the previouse options
+and to cancel any time press CTRL + C
